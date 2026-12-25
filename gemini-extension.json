@@ -1,0 +1,9 @@
+{
+  "name": "appvibed",
+  "version": "1.0.0",
+  "description": "Find React + Tailwind components with their code, and finished web apps sold with full source code, from AppVibed.",
+  "contextFileName": "GEMINI.md",
+  "mcpServers": {
+    "appvibed": { "httpUrl": "https://appvibed.com/mcp/shop" }
+  }
+}

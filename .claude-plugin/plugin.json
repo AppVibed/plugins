@@ -1,0 +1,24 @@
+{
+  "name": "appvibed",
+  "displayName": "AppVibed",
+  "version": "1.0.0",
+  "description": "Find React + Tailwind components with their code, and finished web apps sold with full source code, from AppVibed.",
+  "author": {
+    "name": "TECHMA inc.",
+    "email": "support@appvibed.com",
+    "url": "https://appvibed.com"
+  },
+  "homepage": "https://appvibed.com/for-agents",
+  "repository": "https://github.com/AppVibed/plugins",
+  "license": "MIT",
+  "keywords": [
+    "components",
+    "react",
+    "tailwind",
+    "shadcn",
+    "templates",
+    "ui",
+    "source-code"
+  ],
+  "privacyPolicyUrl": "https://appvibed.com/privacy"
+}

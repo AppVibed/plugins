@@ -1,0 +1,8 @@
+{
+  "name": "appvibed-plugins",
+  "owner": { "name": "TECHMA inc.", "email": "support@appvibed.com" },
+  "description": "The AppVibed plugin for Claude Code.",
+  "plugins": [
+    { "name": "appvibed", "source": "./", "description": "Find React + Tailwind components with their code, and finished web apps sold with full source code, from AppVibed." }
+  ]
+}

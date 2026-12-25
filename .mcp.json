@@ -1,0 +1,5 @@
+{
+  "mcpServers": {
+    "appvibed": { "type": "http", "url": "https://appvibed.com/mcp/shop" }
+  }
+}
